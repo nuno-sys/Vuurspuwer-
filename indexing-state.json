@@ -1,21 +1,6 @@
 {
 "historie": [
 {
-"datum": "2026-09-01",
-"urls": [
-"https://vuurspuwer.com/halloween/",
-"https://vuurspuwer.com/de/halloween/",
-"https://vuurspuwer.com/en/halloween/",
-"https://vuurspuwer.com/fr/halloween/",
-"https://vuurspuwer.com/halloween-amsterdam/",
-"https://vuurspuwer.com/halloween-antwerpen/",
-"https://vuurspuwer.com/halloween-breda/",
-"https://vuurspuwer.com/halloween-brugge/",
-"https://vuurspuwer.com/halloween-brussel/",
-"https://vuurspuwer.com/halloween-den-haag/"
-]
-},
-{
 "datum": "2026-09-02",
 "urls": [
 "https://vuurspuwer.com/vuurshow-bedrijfsfeest/",
@@ -1291,6 +1276,21 @@
 "https://vuurspuwer.com/fr/cracheur-de-feu-bruxelles/",
 "https://vuurspuwer.com/fr/cracheur-de-feu-charleroi/"
 ]
+},
+{
+"datum": "2026-12-04",
+"urls": [
+"https://vuurspuwer.com/fr/cracheur-de-feu-liege/",
+"https://vuurspuwer.com/fr/cracheur-de-feu-mons/",
+"https://vuurspuwer.com/fr/cracheur-de-feu-namur/",
+"https://vuurspuwer.com/fr/evjf-evg-activite/",
+"https://vuurspuwer.com/fr/glossaire-du-feu/",
+"https://vuurspuwer.com/fr/photos/",
+"https://vuurspuwer.com/fr/prix-cracheur-de-feu/",
+"https://vuurspuwer.com/fr/spectacle-de-fakir/",
+"https://vuurspuwer.com/fr/spectacle-de-feu-anniversaire/",
+"https://vuurspuwer.com/fr/spectacle-de-feu-mariage/"
+]
 }
 ],
 "laatst": {
@@ -1370,21 +1370,21 @@
 "https://vuurspuwer.com/fr/contact/": "2026-12-03",
 "https://vuurspuwer.com/fr/cracheur-de-feu-bruxelles/": "2026-12-03",
 "https://vuurspuwer.com/fr/cracheur-de-feu-charleroi/": "2026-12-03",
-"https://vuurspuwer.com/fr/cracheur-de-feu-liege/": "2026-11-10",
+"https://vuurspuwer.com/fr/cracheur-de-feu-liege/": "2026-12-04",
 "https://vuurspuwer.com/fr/cracheur-de-feu-luxembourg/": "2026-11-21",
-"https://vuurspuwer.com/fr/cracheur-de-feu-mons/": "2026-11-11",
-"https://vuurspuwer.com/fr/cracheur-de-feu-namur/": "2026-11-11",
-"https://vuurspuwer.com/fr/evjf-evg-activite/": "2026-11-11",
-"https://vuurspuwer.com/fr/glossaire-du-feu/": "2026-11-11",
+"https://vuurspuwer.com/fr/cracheur-de-feu-mons/": "2026-12-04",
+"https://vuurspuwer.com/fr/cracheur-de-feu-namur/": "2026-12-04",
+"https://vuurspuwer.com/fr/evjf-evg-activite/": "2026-12-04",
+"https://vuurspuwer.com/fr/glossaire-du-feu/": "2026-12-04",
 "https://vuurspuwer.com/fr/halloween/": "2026-11-20",
 "https://vuurspuwer.com/fr/mentaliste-spectacle/": "2026-11-21",
-"https://vuurspuwer.com/fr/photos/": "2026-11-11",
-"https://vuurspuwer.com/fr/prix-cracheur-de-feu/": "2026-11-11",
-"https://vuurspuwer.com/fr/spectacle-de-fakir/": "2026-11-11",
-"https://vuurspuwer.com/fr/spectacle-de-feu-anniversaire/": "2026-11-11",
+"https://vuurspuwer.com/fr/photos/": "2026-12-04",
+"https://vuurspuwer.com/fr/prix-cracheur-de-feu/": "2026-12-04",
+"https://vuurspuwer.com/fr/spectacle-de-fakir/": "2026-12-04",
+"https://vuurspuwer.com/fr/spectacle-de-feu-anniversaire/": "2026-12-04",
 "https://vuurspuwer.com/fr/spectacle-de-feu-entreprise/": "2026-11-20",
 "https://vuurspuwer.com/fr/spectacle-de-feu-festival/": "2026-11-24",
-"https://vuurspuwer.com/fr/spectacle-de-feu-mariage/": "2026-11-11",
+"https://vuurspuwer.com/fr/spectacle-de-feu-mariage/": "2026-12-04",
 "https://vuurspuwer.com/fr/spectacle-de-feu/": "2026-11-11",
 "https://vuurspuwer.com/fr/spectacle-de-reptiles/": "2026-11-22",
 "https://vuurspuwer.com/fr/spectacle-noel-nouvel-an/": "2026-12-03",
