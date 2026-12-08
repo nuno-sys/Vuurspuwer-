@@ -1,4 +1,4 @@
-# Indexeer-dagplan 2026-12-07
+# Indexeer-dagplan 2026-12-08
 
 Google kent géén open aanmeld-API voor gewone pagina's, dus deze tien
 adressen zijn met de hand aan te melden. Klik een link, druk op
@@ -6,20 +6,20 @@ adressen zijn met de hand aan te melden. Klik een link, druk op
 
 | # | Pagina | Aanmelden bij Google |
 |---|---|---|
-| 1 | `ideeen-en-tips-voor-het-leukste-kinderfeestje` | [openen in Search Console](https://search.google.com/search-console/inspect?resource_id=sc-domain%3Avuurspuwer.com&id=https%3A%2F%2Fvuurspuwer.com%2Fideeen-en-tips-voor-het-leukste-kinderfeestje%2F) |
-| 2 | `privacybeleid` | [openen in Search Console](https://search.google.com/search-console/inspect?resource_id=sc-domain%3Avuurspuwer.com&id=https%3A%2F%2Fvuurspuwer.com%2Fprivacybeleid%2F) |
-| 3 | `professionele-vuurspuwer-huren` | [openen in Search Console](https://search.google.com/search-console/inspect?resource_id=sc-domain%3Avuurspuwer.com&id=https%3A%2F%2Fvuurspuwer.com%2Fprofessionele-vuurspuwer-huren%2F) |
-| 4 | `reptielenhow` | [openen in Search Console](https://search.google.com/search-console/inspect?resource_id=sc-domain%3Avuurspuwer.com&id=https%3A%2F%2Fvuurspuwer.com%2Freptielenhow%2F) |
-| 5 | `spectaculaire-vuurspuwer-aachen-maak-uw-evenement-in-de-keizerstad-onvergetelijk` | [openen in Search Console](https://search.google.com/search-console/inspect?resource_id=sc-domain%3Avuurspuwer.com&id=https%3A%2F%2Fvuurspuwer.com%2Fspectaculaire-vuurspuwer-aachen-maak-uw-evenement-in-de-keizerstad-onvergetelijk%2F) |
-| 6 | `themafeest-ideeen-en-voorbeelden` | [openen in Search Console](https://search.google.com/search-console/inspect?resource_id=sc-domain%3Avuurspuwer.com&id=https%3A%2F%2Fvuurspuwer.com%2Fthemafeest-ideeen-en-voorbeelden%2F) |
-| 7 | `tips-om-origineel-je-verjaardag-te-vieren` | [openen in Search Console](https://search.google.com/search-console/inspect?resource_id=sc-domain%3Avuurspuwer.com&id=https%3A%2F%2Fvuurspuwer.com%2Ftips-om-origineel-je-verjaardag-te-vieren%2F) |
-| 8 | `tips-voor-een-knallend-oud-en-nieuw-feest` | [openen in Search Console](https://search.google.com/search-console/inspect?resource_id=sc-domain%3Avuurspuwer.com&id=https%3A%2F%2Fvuurspuwer.com%2Ftips-voor-een-knallend-oud-en-nieuw-feest%2F) |
-| 9 | `tips-voor-een-onvergetelijk-personeelsfeest` | [openen in Search Console](https://search.google.com/search-console/inspect?resource_id=sc-domain%3Avuurspuwer.com&id=https%3A%2F%2Fvuurspuwer.com%2Ftips-voor-een-onvergetelijk-personeelsfeest%2F) |
-| 10 | `vlammenshow` | [openen in Search Console](https://search.google.com/search-console/inspect?resource_id=sc-domain%3Avuurspuwer.com&id=https%3A%2F%2Fvuurspuwer.com%2Fvlammenshow%2F) |
+| 1 | `vuurshow-in-belgie-boeken-vlaanderen-wallonie` | [openen in Search Console](https://search.google.com/search-console/inspect?resource_id=sc-domain%3Avuurspuwer.com&id=https%3A%2F%2Fvuurspuwer.com%2Fvuurshow-in-belgie-boeken-vlaanderen-wallonie%2F) |
+| 2 | `fakirshow-wat-gebeurt-er-precies` | [openen in Search Console](https://search.google.com/search-console/inspect?resource_id=sc-domain%3Avuurspuwer.com&id=https%3A%2F%2Fvuurspuwer.com%2Ffakirshow-wat-gebeurt-er-precies%2F) |
+| 3 | `vuurspuwer-boeken-voor-1001-nacht-themafeest` | [openen in Search Console](https://search.google.com/search-console/inspect?resource_id=sc-domain%3Avuurspuwer.com&id=https%3A%2F%2Fvuurspuwer.com%2Fvuurspuwer-boeken-voor-1001-nacht-themafeest%2F) |
+| 4 | `vuurspuwer-boeken-voor-buurtfeest` | [openen in Search Console](https://search.google.com/search-console/inspect?resource_id=sc-domain%3Avuurspuwer.com&id=https%3A%2F%2Fvuurspuwer.com%2Fvuurspuwer-boeken-voor-buurtfeest%2F) |
+| 5 | `vuurspuwer-boeken-voor-caribean-themafeest` | [openen in Search Console](https://search.google.com/search-console/inspect?resource_id=sc-domain%3Avuurspuwer.com&id=https%3A%2F%2Fvuurspuwer.com%2Fvuurspuwer-boeken-voor-caribean-themafeest%2F) |
+| 6 | `vuurspuwer-boeken-voor-een-afscheidsfeest-de-ultieme-spectaculaire-ervaring` | [openen in Search Console](https://search.google.com/search-console/inspect?resource_id=sc-domain%3Avuurspuwer.com&id=https%3A%2F%2Fvuurspuwer.com%2Fvuurspuwer-boeken-voor-een-afscheidsfeest-de-ultieme-spectaculaire-ervaring%2F) |
+| 7 | `vuurspuwer-boeken-voor-een-carnaval-evenement-de-ultieme-spectaculaire-ervaring` | [openen in Search Console](https://search.google.com/search-console/inspect?resource_id=sc-domain%3Avuurspuwer.com&id=https%3A%2F%2Fvuurspuwer.com%2Fvuurspuwer-boeken-voor-een-carnaval-evenement-de-ultieme-spectaculaire-ervaring%2F) |
+| 8 | `vuurspuwer-boeken-voor-een-cowboy-en-indianen-feest-de-ultieme-spectaculaire-ervaring` | [openen in Search Console](https://search.google.com/search-console/inspect?resource_id=sc-domain%3Avuurspuwer.com&id=https%3A%2F%2Fvuurspuwer.com%2Fvuurspuwer-boeken-voor-een-cowboy-en-indianen-feest-de-ultieme-spectaculaire-ervaring%2F) |
+| 9 | `vuurspuwer-boeken-voor-een-cultureel-evenement-de-ultieme-spectaculaire-ervaring` | [openen in Search Console](https://search.google.com/search-console/inspect?resource_id=sc-domain%3Avuurspuwer.com&id=https%3A%2F%2Fvuurspuwer.com%2Fvuurspuwer-boeken-voor-een-cultureel-evenement-de-ultieme-spectaculaire-ervaring%2F) |
+| 10 | `vuurspuwer-boeken-voor-een-diploma-uitreiking-de-ultieme-spectaculaire-ervaring` | [openen in Search Console](https://search.google.com/search-console/inspect?resource_id=sc-domain%3Avuurspuwer.com&id=https%3A%2F%2Fvuurspuwer.com%2Fvuurspuwer-boeken-voor-een-diploma-uitreiking-de-ultieme-spectaculaire-ervaring%2F) |
 
 ## Automatisch verstuurd
 
 - IndexNow: 200 (10 adressen)
 - Bing API: overgeslagen (geen BING_API_KEY ingesteld)
 
-_Volgende ronde: 2026-12-08_
+_Volgende ronde: 2026-12-09_
