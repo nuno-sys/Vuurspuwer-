@@ -1,21 +1,6 @@
 {
 "historie": [
 {
-"datum": "2026-09-09",
-"urls": [
-"https://vuurspuwer.com/en/fire-breathing-workshop/",
-"https://vuurspuwer.com/en/fire-glossary/",
-"https://vuurspuwer.com/en/fire-show-birthday/",
-"https://vuurspuwer.com/en/fire-show-wedding/",
-"https://vuurspuwer.com/en/fire-show/",
-"https://vuurspuwer.com/en/fireworks-alternative/",
-"https://vuurspuwer.com/en/photos/",
-"https://vuurspuwer.com/en/reviews/",
-"https://vuurspuwer.com/en/videos/",
-"https://vuurspuwer.com/fr/"
-]
-},
-{
 "datum": "2026-09-10",
 "urls": [
 "https://vuurspuwer.com/fr/a-propos-de-nuno/",
@@ -1291,6 +1276,21 @@
 "https://vuurspuwer.com/fr/halloween/",
 "https://vuurspuwer.com/vuurspuwer-inhuren-in-krefeld-een-vlammend-spektakel-voor-uw-event/"
 ]
+},
+{
+"datum": "2026-12-12",
+"urls": [
+"https://vuurspuwer.com/vuurspuwer-boeken-in-apeldoorn/",
+"https://vuurspuwer.com/vuurspuwer-boeken-in-maastricht/",
+"https://vuurspuwer.com/vuurspuwer-boeken-in-roeselare/",
+"https://vuurspuwer.com/de/feuerspucker-luxemburg/",
+"https://vuurspuwer.com/de/mentalist-buchen/",
+"https://vuurspuwer.com/de/reptilienshow/",
+"https://vuurspuwer.com/en/mentalist-hire/",
+"https://vuurspuwer.com/en/reptile-show/",
+"https://vuurspuwer.com/fr/cracheur-de-feu-luxembourg/",
+"https://vuurspuwer.com/fr/mentaliste-spectacle/"
+]
 }
 ],
 "laatst": {
@@ -1319,7 +1319,7 @@
 "https://vuurspuwer.com/de/feuerspucker-kleve/": "2026-11-28",
 "https://vuurspuwer.com/de/feuerspucker-kosten/": "2026-11-28",
 "https://vuurspuwer.com/de/feuerspucker-krefeld/": "2026-11-28",
-"https://vuurspuwer.com/de/feuerspucker-luxemburg/": "2026-11-21",
+"https://vuurspuwer.com/de/feuerspucker-luxemburg/": "2026-12-12",
 "https://vuurspuwer.com/de/feuerspucker-moenchengladbach/": "2026-11-28",
 "https://vuurspuwer.com/de/feuerspucker-workshop/": "2026-11-28",
 "https://vuurspuwer.com/de/feuerwerk-alternative/": "2026-11-28",
@@ -1327,8 +1327,8 @@
 "https://vuurspuwer.com/de/halloween/": "2026-12-11",
 "https://vuurspuwer.com/de/junggesellenabschied/": "2026-11-30",
 "https://vuurspuwer.com/de/kontakt/": "2026-11-30",
-"https://vuurspuwer.com/de/mentalist-buchen/": "2026-11-21",
-"https://vuurspuwer.com/de/reptilienshow/": "2026-11-21",
+"https://vuurspuwer.com/de/mentalist-buchen/": "2026-12-12",
+"https://vuurspuwer.com/de/reptilienshow/": "2026-12-12",
 "https://vuurspuwer.com/de/ueber-nuno/": "2026-11-30",
 "https://vuurspuwer.com/de/videos/": "2026-11-30",
 "https://vuurspuwer.com/de/weihnachtsfeier-silvester-show/": "2026-11-30",
@@ -1349,9 +1349,9 @@
 "https://vuurspuwer.com/en/fire-show/": "2026-12-02",
 "https://vuurspuwer.com/en/fireworks-alternative/": "2026-12-02",
 "https://vuurspuwer.com/en/halloween/": "2026-12-11",
-"https://vuurspuwer.com/en/mentalist-hire/": "2026-11-21",
+"https://vuurspuwer.com/en/mentalist-hire/": "2026-12-12",
 "https://vuurspuwer.com/en/photos/": "2026-12-02",
-"https://vuurspuwer.com/en/reptile-show/": "2026-11-21",
+"https://vuurspuwer.com/en/reptile-show/": "2026-12-12",
 "https://vuurspuwer.com/en/reviews/": "2026-12-02",
 "https://vuurspuwer.com/en/videos/": "2026-12-03",
 "https://vuurspuwer.com/entertainer-huren-voor-bedrijfsfeest/": "2026-12-05",
@@ -1371,13 +1371,13 @@
 "https://vuurspuwer.com/fr/cracheur-de-feu-bruxelles/": "2026-12-03",
 "https://vuurspuwer.com/fr/cracheur-de-feu-charleroi/": "2026-12-03",
 "https://vuurspuwer.com/fr/cracheur-de-feu-liege/": "2026-12-04",
-"https://vuurspuwer.com/fr/cracheur-de-feu-luxembourg/": "2026-11-21",
+"https://vuurspuwer.com/fr/cracheur-de-feu-luxembourg/": "2026-12-12",
 "https://vuurspuwer.com/fr/cracheur-de-feu-mons/": "2026-12-04",
 "https://vuurspuwer.com/fr/cracheur-de-feu-namur/": "2026-12-04",
 "https://vuurspuwer.com/fr/evjf-evg-activite/": "2026-12-04",
 "https://vuurspuwer.com/fr/glossaire-du-feu/": "2026-12-04",
 "https://vuurspuwer.com/fr/halloween/": "2026-12-11",
-"https://vuurspuwer.com/fr/mentaliste-spectacle/": "2026-11-21",
+"https://vuurspuwer.com/fr/mentaliste-spectacle/": "2026-12-12",
 "https://vuurspuwer.com/fr/photos/": "2026-12-04",
 "https://vuurspuwer.com/fr/prix-cracheur-de-feu/": "2026-12-04",
 "https://vuurspuwer.com/fr/spectacle-de-fakir/": "2026-12-04",
@@ -1436,7 +1436,7 @@
 "https://vuurspuwer.com/vuurspuwen-op-locatie-wat-zijn-de-veiligheidsvereisten-het-complete-antwoord-door-vuurspuwer-nuno/": "2026-10-04",
 "https://vuurspuwer.com/vuurspuwer-boeken-in-amsterdam/": "2026-11-24",
 "https://vuurspuwer.com/vuurspuwer-boeken-in-antwerpen/": "2026-11-24",
-"https://vuurspuwer.com/vuurspuwer-boeken-in-apeldoorn/": "2026-11-21",
+"https://vuurspuwer.com/vuurspuwer-boeken-in-apeldoorn/": "2026-12-12",
 "https://vuurspuwer.com/vuurspuwer-boeken-in-breda/": "2026-11-24",
 "https://vuurspuwer.com/vuurspuwer-boeken-in-brugge/": "2026-11-24",
 "https://vuurspuwer.com/vuurspuwer-boeken-in-brussel/": "2026-11-25",
@@ -1446,9 +1446,9 @@
 "https://vuurspuwer.com/vuurspuwer-boeken-in-groningen/": "2026-11-25",
 "https://vuurspuwer.com/vuurspuwer-boeken-in-leuven/": "2026-11-25",
 "https://vuurspuwer.com/vuurspuwer-boeken-in-liege/": "2026-11-25",
-"https://vuurspuwer.com/vuurspuwer-boeken-in-maastricht/": "2026-11-21",
+"https://vuurspuwer.com/vuurspuwer-boeken-in-maastricht/": "2026-12-12",
 "https://vuurspuwer.com/vuurspuwer-boeken-in-mechelen/": "2026-11-25",
-"https://vuurspuwer.com/vuurspuwer-boeken-in-roeselare/": "2026-11-21",
+"https://vuurspuwer.com/vuurspuwer-boeken-in-roeselare/": "2026-12-12",
 "https://vuurspuwer.com/vuurspuwer-boeken-in-rotterdam/": "2026-11-25",
 "https://vuurspuwer.com/vuurspuwer-boeken-in-tilburg/": "2026-11-27",
 "https://vuurspuwer.com/vuurspuwer-boeken-in-utrecht/": "2026-11-27",
