@@ -1,21 +1,6 @@
 {
 "historie": [
 {
-"datum": "2026-09-10",
-"urls": [
-"https://vuurspuwer.com/fr/a-propos-de-nuno/",
-"https://vuurspuwer.com/fr/alternative-feu-artifice/",
-"https://vuurspuwer.com/fr/atelier-cracheur-de-feu/",
-"https://vuurspuwer.com/fr/avis/",
-"https://vuurspuwer.com/fr/contact/",
-"https://vuurspuwer.com/fr/cracheur-de-feu-bruxelles/",
-"https://vuurspuwer.com/fr/cracheur-de-feu-charleroi/",
-"https://vuurspuwer.com/fr/cracheur-de-feu-liege/",
-"https://vuurspuwer.com/fr/cracheur-de-feu-mons/",
-"https://vuurspuwer.com/fr/cracheur-de-feu-namur/"
-]
-},
-{
 "datum": "2026-09-11",
 "urls": [
 "https://vuurspuwer.com/fr/evjf-evg-activite/",
@@ -1291,6 +1276,21 @@
 "https://vuurspuwer.com/fr/cracheur-de-feu-luxembourg/",
 "https://vuurspuwer.com/fr/mentaliste-spectacle/"
 ]
+},
+{
+"datum": "2026-12-13",
+"urls": [
+"https://vuurspuwer.com/fr/spectacle-de-reptiles/",
+"https://vuurspuwer.com/mentalist-bedrijfsfeest/",
+"https://vuurspuwer.com/vuurspuwer-monchengladbach-spectaculaire-vuurshows-net-over-de-grens/",
+"https://vuurspuwer.com/vuurwerkshow-of-vuurshow-wat-mag-nog/",
+"https://vuurspuwer.com/waar-kun-je-een-entertainer-inhuren/",
+"https://vuurspuwer.com/wat-is-de-minimale-benodigde-ruimte-voor-een-vuurshow-buiten-faq/",
+"https://vuurspuwer.com/wat-is-vuurspuwen-en-hoe-werkt-het/",
+"https://vuurspuwer.com/zijn-er-speciale-vergunningen-nodig-voor-vuurspuwen-faq/",
+"https://vuurspuwer.com/zo-organiseer-je-een-geslaagd-verrassingsfeestje/",
+"https://vuurspuwer.com/mentalist-boeken/"
+]
 }
 ],
 "laatst": {
@@ -1386,7 +1386,7 @@
 "https://vuurspuwer.com/fr/spectacle-de-feu-festival/": "2026-11-24",
 "https://vuurspuwer.com/fr/spectacle-de-feu-mariage/": "2026-12-04",
 "https://vuurspuwer.com/fr/spectacle-de-feu/": "2026-12-05",
-"https://vuurspuwer.com/fr/spectacle-de-reptiles/": "2026-11-22",
+"https://vuurspuwer.com/fr/spectacle-de-reptiles/": "2026-12-13",
 "https://vuurspuwer.com/fr/spectacle-noel-nouvel-an/": "2026-12-03",
 "https://vuurspuwer.com/fr/videos/": "2026-12-05",
 "https://vuurspuwer.com/halloween-amsterdam/": "2026-09-01",
@@ -1409,8 +1409,8 @@
 "https://vuurspuwer.com/kerst-nieuwjaar-entertainment/": "2026-11-23",
 "https://vuurspuwer.com/kerstthema-idee-voor-een-onvergetelijk-kerstfeest/": "2026-12-05",
 "https://vuurspuwer.com/locaties-vuurshows-nederland-belgie/": "2026-11-24",
-"https://vuurspuwer.com/mentalist-bedrijfsfeest/": "2026-11-22",
-"https://vuurspuwer.com/mentalist-boeken/": "2026-11-22",
+"https://vuurspuwer.com/mentalist-bedrijfsfeest/": "2026-12-13",
+"https://vuurspuwer.com/mentalist-boeken/": "2026-12-13",
 "https://vuurspuwer.com/over-nuno/": "2026-12-05",
 "https://vuurspuwer.com/privacybeleid/": "2026-12-07",
 "https://vuurspuwer.com/professionele-vuurspuwer-huren/": "2026-12-07",
@@ -1485,24 +1485,24 @@
 "https://vuurspuwer.com/vuurspuwer-inhuren-in-kleve-breng-vurige-magie-naar-de-grensregio/": "2026-12-10",
 "https://vuurspuwer.com/vuurspuwer-inhuren-in-krefeld-een-vlammend-spektakel-voor-uw-event/": "2026-12-11",
 "https://vuurspuwer.com/vuurspuwer-inhuren/": "2026-11-23",
-"https://vuurspuwer.com/vuurspuwer-monchengladbach-spectaculaire-vuurshows-net-over-de-grens/": "2026-11-18",
+"https://vuurspuwer.com/vuurspuwer-monchengladbach-spectaculaire-vuurshows-net-over-de-grens/": "2026-12-13",
 "https://vuurspuwer.com/vuurspuwer-nuno-de-perfecte-toevoeging-aan-jouw-bruiloft-of-bedrijfsfeest/": "2026-09-12",
 "https://vuurspuwer.com/vuurwerk-alternatief/": "2026-11-25",
-"https://vuurspuwer.com/vuurwerkshow-of-vuurshow-wat-mag-nog/": "2026-11-18",
-"https://vuurspuwer.com/waar-kun-je-een-entertainer-inhuren/": "2026-11-19",
+"https://vuurspuwer.com/vuurwerkshow-of-vuurshow-wat-mag-nog/": "2026-12-13",
+"https://vuurspuwer.com/waar-kun-je-een-entertainer-inhuren/": "2026-12-13",
 "https://vuurspuwer.com/wat-is-de-beste-tijd-van-het-jaar-voor-een-vuurshow-het-complete-antwoord-door-vuurspuwer-nuno/": "2026-10-08",
 "https://vuurspuwer.com/wat-is-de-culturele-betekenis-van-fakirisme-het-complete-antwoord-door-vuurspuwer-nuno/": "2026-10-08",
 "https://vuurspuwer.com/wat-is-de-geschiedenis-van-vuurspuwen-het-complete-antwoord-door-vuurspuwer-nuno/": "2026-10-08",
-"https://vuurspuwer.com/wat-is-de-minimale-benodigde-ruimte-voor-een-vuurshow-buiten-faq/": "2026-11-19",
+"https://vuurspuwer.com/wat-is-de-minimale-benodigde-ruimte-voor-een-vuurshow-buiten-faq/": "2026-12-13",
 "https://vuurspuwer.com/wat-is-mentalisme/": "2026-11-22",
-"https://vuurspuwer.com/wat-is-vuurspuwen-en-hoe-werkt-het/": "2026-11-19",
+"https://vuurspuwer.com/wat-is-vuurspuwen-en-hoe-werkt-het/": "2026-12-13",
 "https://vuurspuwer.com/wat-kost-een-fakirshow-met-spijkerbed-per-uur-het-complete-antwoord-door-vuurspuwer-nuno/": "2026-10-08",
 "https://vuurspuwer.com/wat-kost-een-vuurspuwer/": "2026-11-23",
 "https://vuurspuwer.com/wat-vieren-we-met-halloween-en-hoe-is-het-ontstaan/": "2026-12-06",
 "https://vuurspuwer.com/wat-zijn-de-populairste-themas-voor-een-fakirshow-het-complete-antwoord-door-vuurspuwer-nuno/": "2026-10-08",
 "https://vuurspuwer.com/wordt-de-show-aangepast-aan-het-thema-van-het-evenement-het-complete-antwoord-door-vuurspuwer-nuno/": "2026-10-08",
 "https://vuurspuwer.com/workshop-vuurspuwen/": "2026-11-24",
-"https://vuurspuwer.com/zijn-er-speciale-vergunningen-nodig-voor-vuurspuwen-faq/": "2026-11-19",
-"https://vuurspuwer.com/zo-organiseer-je-een-geslaagd-verrassingsfeestje/": "2026-11-20"
+"https://vuurspuwer.com/zijn-er-speciale-vergunningen-nodig-voor-vuurspuwen-faq/": "2026-12-13",
+"https://vuurspuwer.com/zo-organiseer-je-een-geslaagd-verrassingsfeestje/": "2026-12-13"
 }
 }
