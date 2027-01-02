@@ -1,4 +1,4 @@
-# Indexeer-dagplan 2027-01-01
+# Indexeer-dagplan 2027-01-02
 
 Google kent géén open aanmeld-API voor gewone pagina's, dus deze tien
 adressen zijn met de hand aan te melden. Klik een link, druk op
@@ -6,20 +6,20 @@ adressen zijn met de hand aan te melden. Klik een link, druk op
 
 | # | Pagina | Aanmelden bij Google |
 |---|---|---|
-| 1 | `fr/spectacle-de-reptiles` | [openen in Search Console](https://search.google.com/search-console/inspect?resource_id=sc-domain%3Avuurspuwer.com&id=https%3A%2F%2Fvuurspuwer.com%2Ffr%2Fspectacle-de-reptiles%2F) |
-| 2 | `mentalist-bedrijfsfeest` | [openen in Search Console](https://search.google.com/search-console/inspect?resource_id=sc-domain%3Avuurspuwer.com&id=https%3A%2F%2Fvuurspuwer.com%2Fmentalist-bedrijfsfeest%2F) |
-| 3 | `mentalist-boeken` | [openen in Search Console](https://search.google.com/search-console/inspect?resource_id=sc-domain%3Avuurspuwer.com&id=https%3A%2F%2Fvuurspuwer.com%2Fmentalist-boeken%2F) |
-| 4 | `vuurspuwer-monchengladbach-spectaculaire-vuurshows-net-over-de-grens` | [openen in Search Console](https://search.google.com/search-console/inspect?resource_id=sc-domain%3Avuurspuwer.com&id=https%3A%2F%2Fvuurspuwer.com%2Fvuurspuwer-monchengladbach-spectaculaire-vuurshows-net-over-de-grens%2F) |
-| 5 | `vuurwerkshow-of-vuurshow-wat-mag-nog` | [openen in Search Console](https://search.google.com/search-console/inspect?resource_id=sc-domain%3Avuurspuwer.com&id=https%3A%2F%2Fvuurspuwer.com%2Fvuurwerkshow-of-vuurshow-wat-mag-nog%2F) |
-| 6 | `waar-kun-je-een-entertainer-inhuren` | [openen in Search Console](https://search.google.com/search-console/inspect?resource_id=sc-domain%3Avuurspuwer.com&id=https%3A%2F%2Fvuurspuwer.com%2Fwaar-kun-je-een-entertainer-inhuren%2F) |
-| 7 | `wat-is-de-minimale-benodigde-ruimte-voor-een-vuurshow-buiten-faq` | [openen in Search Console](https://search.google.com/search-console/inspect?resource_id=sc-domain%3Avuurspuwer.com&id=https%3A%2F%2Fvuurspuwer.com%2Fwat-is-de-minimale-benodigde-ruimte-voor-een-vuurshow-buiten-faq%2F) |
-| 8 | `wat-is-vuurspuwen-en-hoe-werkt-het` | [openen in Search Console](https://search.google.com/search-console/inspect?resource_id=sc-domain%3Avuurspuwer.com&id=https%3A%2F%2Fvuurspuwer.com%2Fwat-is-vuurspuwen-en-hoe-werkt-het%2F) |
-| 9 | `zijn-er-speciale-vergunningen-nodig-voor-vuurspuwen-faq` | [openen in Search Console](https://search.google.com/search-console/inspect?resource_id=sc-domain%3Avuurspuwer.com&id=https%3A%2F%2Fvuurspuwer.com%2Fzijn-er-speciale-vergunningen-nodig-voor-vuurspuwen-faq%2F) |
-| 10 | `zo-organiseer-je-een-geslaagd-verrassingsfeestje` | [openen in Search Console](https://search.google.com/search-console/inspect?resource_id=sc-domain%3Avuurspuwer.com&id=https%3A%2F%2Fvuurspuwer.com%2Fzo-organiseer-je-een-geslaagd-verrassingsfeestje%2F) |
+| 1 | `fakir-show-inhuren` | [openen in Search Console](https://search.google.com/search-console/inspect?resource_id=sc-domain%3Avuurspuwer.com&id=https%3A%2F%2Fvuurspuwer.com%2Ffakir-show-inhuren%2F) |
+| 2 | `halloween` | [openen in Search Console](https://search.google.com/search-console/inspect?resource_id=sc-domain%3Avuurspuwer.com&id=https%3A%2F%2Fvuurspuwer.com%2Fhalloween%2F) |
+| 3 | `kerst-nieuwjaar-entertainment` | [openen in Search Console](https://search.google.com/search-console/inspect?resource_id=sc-domain%3Avuurspuwer.com&id=https%3A%2F%2Fvuurspuwer.com%2Fkerst-nieuwjaar-entertainment%2F) |
+| 4 | `vrijgezellenfeest` | [openen in Search Console](https://search.google.com/search-console/inspect?resource_id=sc-domain%3Avuurspuwer.com&id=https%3A%2F%2Fvuurspuwer.com%2Fvrijgezellenfeest%2F) |
+| 5 | `vuur-woordenboek` | [openen in Search Console](https://search.google.com/search-console/inspect?resource_id=sc-domain%3Avuurspuwer.com&id=https%3A%2F%2Fvuurspuwer.com%2Fvuur-woordenboek%2F) |
+| 6 | `vuurshow-bedrijfsfeest` | [openen in Search Console](https://search.google.com/search-console/inspect?resource_id=sc-domain%3Avuurspuwer.com&id=https%3A%2F%2Fvuurspuwer.com%2Fvuurshow-bedrijfsfeest%2F) |
+| 7 | `vuurshow-festival` | [openen in Search Console](https://search.google.com/search-console/inspect?resource_id=sc-domain%3Avuurspuwer.com&id=https%3A%2F%2Fvuurspuwer.com%2Fvuurshow-festival%2F) |
+| 8 | `vuurspuwer-inhuren` | [openen in Search Console](https://search.google.com/search-console/inspect?resource_id=sc-domain%3Avuurspuwer.com&id=https%3A%2F%2Fvuurspuwer.com%2Fvuurspuwer-inhuren%2F) |
+| 9 | `wat-kost-een-vuurspuwer` | [openen in Search Console](https://search.google.com/search-console/inspect?resource_id=sc-domain%3Avuurspuwer.com&id=https%3A%2F%2Fvuurspuwer.com%2Fwat-kost-een-vuurspuwer%2F) |
+| 10 | `workshop-vuurspuwen` | [openen in Search Console](https://search.google.com/search-console/inspect?resource_id=sc-domain%3Avuurspuwer.com&id=https%3A%2F%2Fvuurspuwer.com%2Fworkshop-vuurspuwen%2F) |
 
 ## Automatisch verstuurd
 
 - IndexNow: 200 (10 adressen)
 - Bing API: overgeslagen (geen BING_API_KEY ingesteld)
 
-_Volgende ronde: 2027-01-02_
+_Volgende ronde: 2027-01-03_
